@@ -1,0 +1,26 @@
+# Unity-generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Project & IDE files
+*.csproj
+*.sln
+*.user
+*.unityproj
+.vs/
+.vscode/
+*.tmproj
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
